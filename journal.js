@@ -11,10 +11,10 @@ function isOdd(num) {
 }
 
 function generateFullName(firstName, lastName) {
-  const username = firstName + " " + lastName;
+  const fullName = firstName + " " + lastName;
   
-  console.log("Full name: " + username);
-  return username;
+  console.log("Full name: " + fullName);
+  return fullName;
 }
 
 function yearsToDays(age) {
@@ -27,4 +27,11 @@ function shoutWords(text) {
   const theShout = text.toUpperCase();
   console.log("Shouting: " + theShout + "!!!");
   return theShout;
+}
+
+function kmToMiles(km) {
+  let miles = km * 0.62;
+  
+  console.log(km + " km is " + miles + " miles.");
+  return miles;
 }
